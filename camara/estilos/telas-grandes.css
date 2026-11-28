@@ -1,80 +1,37 @@
-@media (min-width: 768px) {
+@media (min-width: 1025px) {
 
+    /* ===== HEADER - SÓ O QUE MUDA NO PC ===== */
     header {
-        background-color: var(--azul);
-        color: var(--branco);
         padding: 0.8rem 2rem;
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
     }
 
     .logo-titulo {
-        display: flex;
-        align-items: center;
         gap: 1rem;
     }
 
     .logo-titulo img {
         width: 65px;
         height: 65px;
-        background: var(--branco);
-        border-radius: 50%;
-        padding: 3px;
-        object-fit: cover;
-    }
-
-    .titulo {
-        display: flex;
-        flex-direction: column;
-        line-height: 1.05;
     }
 
     .nome-cidade {
         font-size: 2.2rem;
-        font-weight: 800;
-        letter-spacing: 1px;
     }
 
     .nome-camara {
         font-size: 0.95rem;
-        font-weight: 400;
         letter-spacing: 3px;
-        text-transform: uppercase;
-        color: var(--dourado);
-        background-color: var(--azul);
-    }
-
-    #menu {
-        display: none;
     }
 
     /* NAV vira linha horizontal */
-    #navegacao {
-        background-color: var(--azul);
-        color: var(--branco);
-        display: flex;
-        flex-direction: row;
-        justify-content: center;
-    }
-
     #navegacao a {
-        color: var(--branco);
-        text-decoration: none;
         border: none;
         padding: 0.8rem 1.5rem;
         font-size: 1.25rem;
-        font-weight: 600;
     }
 
     #navegacao a:hover {
         background: rgba(255, 255, 255, 0.15);
-        color: var(--dourado);
-    }
-
-    #navegacao a.ativo {
-        background-color: var(--azul-claro);
-        border-bottom: 3px solid var(--dourado);
     }
 
     main h1 {
@@ -204,35 +161,37 @@
         margin-top: auto;
     }
 
+    /* ===== FOOTER - DESKTOP ===== */
     footer {
-        background-color: var(--azul);
-        color: var(--branco);
         display: grid;
         grid-template-columns: 1fr auto 1fr;
         padding: 0.8rem 2rem;
         align-items: center;
         font-size: 0.85rem;
-        line-height: 1.4;
         gap: 0.5rem;
     }
 
-    footer p {
-        margin: 0.2rem 0;
+    
+    footer>div:first-child {
+        text-align: left;
+        align-items: flex-start;
+        justify-self: start;
+        width: auto;
     }
 
-    footer h3 {
-        font-size: 1rem;
-        margin: 0 0 0.3rem 0;
+    
+    .footer-meio {
+        justify-self: center;
+        align-items: center;
+        width: auto;
     }
 
+    
     .footer-direita {
         text-align: right;
-    }
-
-    .footer-meio {
-        display: flex;
-        align-items: center;
-        justify-content: center;
+        align-items: flex-end;
+        justify-self: end;
+        width: auto;
     }
 
     .associe-se-grid {
@@ -257,5 +216,19 @@
 
     .card-nivel {
         margin-bottom: 0;
+    }
+
+    .interesse-grid {
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        grid-template-areas:
+            "card1 card2 card3 card4"
+            "card5 card6 card7 card8";
+    }
+
+    .card-interesse figure:hover img {
+        transform: scale(1.08);
+        filter: brightness(1.1) saturate(1.3);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+        cursor: pointer;
     }
 }
