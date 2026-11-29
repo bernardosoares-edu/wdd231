@@ -796,7 +796,3 @@ dialog ul {
     border-radius: 8px;
     margin: 0;
 }
-
-.card-interesse img {
-    transition: transform 0.4s ease, filter 0.4s ease;
-}
