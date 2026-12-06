@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Camisas Negras | Origem</title>
+  <meta name="description"
+    content="Conheça a origem do Vasco e como o time chegou em 1923 para montar os Camisas Negras.">
+  <meta name="author" content="Bernardo Soares da Silva Filho">
+
+  <meta property="og:title" content="Camisas Negras | Página Origem">
+  <meta property="og:description" content="Como o Vasco chegou em 1923 e por que montou esse time.">
+  <meta property="og:image"
+    content="https://bernardosoares-edu.github.io/wdd231/camisas-negras/imagens/logo-camisas.webp">
+  <meta property="og:url" content="https://bernardosoares-edu.github.io/wdd231/camisas-negras/origem.html">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;600&display=swap"
+    rel="stylesheet">
+  <link rel="icon" href="logo-camisas.ico">
+  <link rel="stylesheet" href="estilos/normalize.css">
+  <link rel="stylesheet" href="estilos/telas-pequenas.css">
+  <link rel="stylesheet" href="estilos/telas-medias.css">
+  <link rel="stylesheet" href="estilos/telas-grandes.css">
+
+  <script src="scripts/origem.js" type="module"></script>
+</head>
+
+<body>
+
+  <header>
+    <div class="header-content">
+      <div class="logo">CAMISAS NEGRAS</div>
+      <button id="menu-btn">☰ Menu</button>
+    </div>
+    <nav>
+      <ul id="nav-lista">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="origem.html" class="ativo">Origem</a></li>
+        <li><a href="camisas.html">Os Camisas Negras</a></li>
+        <li><a href="legado.html">Legado</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h2>Origem - Como tudo começou</h2>
+    <img src="imagens/origem.webp" alt="Origem do Vasco" loading="eager" width="500" height="298" fetchpriority="high" class="img-origem">
+    <p>O Vasco foi fundado por portugueses e, em 1923, montou um time diferente de todos os outros da época.</p>
+
+    <!-- LINHA DO TEMPO INTERATIVA - conecta com o origem.js -->
+    <section>
+      <h3>Linha do Tempo</h3>
+      <p>Clique em um ano para ver o que aconteceu:</p>
+      <div class="linha-tempo">
+        <button class="btn ano-btn" data-ano="1898">1898</button>
+        <button class="btn ano-btn" data-ano="1923">1923</button>
+        <button class="btn ano-btn" data-ano="1924">1924</button>
+        <button class="btn ano-btn" data-ano="1927">1927</button>
+      </div>
+      <p id="texto-linha-tempo">Clique em um ano para ver a história.</p>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <img src="imagens/fundacao-1898.webp" alt="Fundação do Vasco em 1898" loading="lazy">
+        <h3>1898 - Fundação</h3>
+        <p>Clube fundado por imigrantes portugueses no Rio de Janeiro.</p>
+      </article>
+      <article class="card">
+        <img src="imagens/time-1923.webp" alt="Time do Vasco de 1923, os Camisas Negras" loading="lazy">
+        <h3>1923 - O Time</h3>
+        <p>Time formado por jogadores negros, mulatos e operários, algo raro na elite do futebol.</p>
+      </article>
+      <article class="card">
+        <img src="imagens/uniforme.webp" alt="Uniforme preto do Vasco" loading="lazy">
+        <h3>O Uniforme Preto</h3>
+        <p>O uniforme preto virou símbolo de luta contra o racismo no futebol.</p>
+      </article>
+    </section>
+
+    <a class="btn" href="camisas.html">CONHECER OS JOGADORES →</a>
+  </main>
+
+  <footer>
+    <div class="footer-container">
+      <div class="footer-esquerda">
+        <p>&copy; <span id="anoatual"></span> - Bernardo Soares da Silva Filho - Brasil</p>
+        <p id="ultimaModificacao"></p>
+        <p id="contador"></p>
+      </div>
+
+      <div class="footer-centro">
+        <a href="SEU-LINK-DO-YOUTUBE" target="_blank">▶ Assista ao vídeo do projeto no YouTube</a>
+      </div>
+
+      <div class="footer-direita">
+        <p>Siga-me:</p>
+        <div class="redes-sociais">
+          <a href="https://web.whatsapp.com/" target="_blank"><img src="imagens/whatsapp.svg" width="28" height="28"
+              alt="WhatsApp"></a>
+          <a href="https://linkedin.com/in/bernardo-soares" target="_blank"><img src="imagens/linkedin.svg" width="28"
+              height="28" alt="LinkedIn"></a>
+          <a href="https://instagram.com/bernardo8oares" target="_blank"><img src="imagens/instagram.svg" width="28"
+              height="28" alt="Instagram"></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

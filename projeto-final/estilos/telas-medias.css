@@ -1,0 +1,80 @@
+/* ===== TABLET - 600px até 999px ===== */
+@media (min-width: 600px) and (max-width: 999px) {
+
+    /* GRID - 2 colunas no tablet */
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+        max-width: 800px;
+        margin: 0 auto;
+    }
+
+    /* HERO - continua cheio no tablet */
+    .hero {
+        width: 100%;
+        max-width: none;
+        border-radius: 0;
+    }
+
+    .hero picture {
+        display: block;
+        width: 100%;
+    }
+
+    .hero img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* NAV - aparece sem precisar clicar no menu */
+    #menu-btn {
+        display: none;
+    }
+
+    #nav-lista {
+        display: flex;
+        justify-content: center;
+        gap: 1rem;
+    }
+
+
+    #nav-lista.aberto {
+    display: flex;
+}
+
+    /* FOOTER - tablet */
+    .footer-container {
+        flex-wrap: wrap;
+        gap: 1.5rem;
+        align-items: flex-start;
+    }
+
+    .footer-esquerda {
+        flex: 1 1 45%;
+        min-width: 220px;
+    }
+
+    .footer-direita {
+        flex: 1 1 45%;
+        min-width: 180px;
+    }
+
+    /* Botão vai pra baixo sozinho */
+    .footer-centro {
+        flex: 1 1 100%;
+        order: 3;
+    }
+
+    .footer-centro a {
+        white-space: normal;
+        text-align: center;
+        line-height: 1.4;
+        max-width: 100%;
+    }
+
+    #contador {
+        white-space: normal;
+        line-height: 1.4;
+    }
+
+
+}

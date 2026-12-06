@@ -1,0 +1,93 @@
+/* ===== GERAL - DESKTOP ===== */
+@media (min-width: 1000px) {
+
+    /* GRID - 3 colunas no PC */
+    .grid {
+        grid-template-columns: repeat(3, 1fr);
+        max-width: 1000px;
+        margin: 0 auto;
+        gap: 1rem;
+    }
+
+    /* HERO - ocupa a tela toda no PC, mas com altura travada */
+    .hero {
+        width: 100%;
+        max-width: none;
+        border-radius: 0;
+        margin-bottom: 1.5rem;
+        height: 70vh;
+        /* aqui que diminui a altura no PC */
+        overflow: hidden;
+    }
+
+    .hero picture {
+        display: block;
+        width: 100%;
+        height: 100%;
+    }
+
+    .hero img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center 25%;
+        
+    }
+
+    .hero-texto {
+        left: 3rem;
+        bottom: 3rem;
+        right: auto;
+        max-width: 520px;
+        padding: 1.75rem;
+    }
+
+    .hero-texto h1 {
+        font-size: 3rem;
+    }
+
+    /* LEGADO - form mais estreito no centro */
+    form {
+        max-width: 600px;
+        margin: 1.5rem auto;
+    }
+
+    /* NAV - mostra barra, esconde hambúrguer no PC */
+    #menu-btn {
+        display: none;
+    }
+
+    #nav-lista {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 0.5rem;
+        background: #222;
+        padding: 0.5rem;
+        list-style: none;
+        margin: 0;
+    }
+
+    #nav-lista a {
+        display: block;
+        color: #fff;
+        text-decoration: none;
+        padding: 0.8rem 1.2rem;
+        border-bottom: 3px solid transparent;
+    }
+
+    #nav-lista a:hover {
+        background: #2a4a5a;
+    }
+
+    #nav-lista a.ativo {
+        background: #2a4a5a;
+        color: #ffcc00;
+        font-weight: 700;
+        border-bottom: 3px solid #ffcc00;
+    }
+
+    #nav-lista.aberto {
+        display: flex;
+    }
+}

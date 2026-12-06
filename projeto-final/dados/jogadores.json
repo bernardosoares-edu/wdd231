@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "nome": "Fausto dos Santos",
+    "posicao": "Meio-campo",
+    "ano": 1923,
+    "imagem": "imagens/fausto.webp",
+    "nivel": "Lenda",
+    "descricao": "Conhecido como a Maravilha Negra, foi um dos maiores meio-campistas da sua época e símbolo da luta contra o racismo no futebol.",
+    "curiosidade": "Foi o primeiro jogador negro a ser ídolo em um clube grande no Brasil."
+  },
+  {
+    "id": 2,
+    "nome": "Jaguaré Bezerra de Vasconcelos",
+    "posicao": "Goleiro",
+    "ano": 1923,
+    "imagem": "imagens/jaguare.webp",
+    "nivel": "Lenda",
+    "descricao": "Goleiro ousado e carismático, ficou famoso por defender pênaltis com o chapéu e sair jogando com os pés.",
+    "curiosidade": "Foi um dos primeiros goleiros brasileiros a jogar na Europa."
+  },
+  {
+    "id": 3,
+    "nome": "Nélson da Conceição",
+    "posicao": "Zagueiro",
+    "ano": 1923,
+    "imagem": "imagens/nelson.webp",
+    "nivel": "Titular",
+    "descricao": "Zagueiro forte e leal, parte da defesa histórica dos Camisas Negras de 1923.",
+    "curiosidade": "Era conhecido pela raça e pela liderança dentro de campo."
+  },
+  {
+    "id": 4,
+    "nome": "Clodoaldo",
+    "posicao": "Zagueiro",
+    "ano": 1923,
+    "imagem": "imagens/clodoaldo.webp",
+    "nivel": "Titular",
+    "descricao": "Defensor técnico e disciplinado, ajudou o Vasco a conquistar o Campeonato Carioca de 1923.",
+    "curiosidade": "Fazia parte da famosa linha defensiva que parou os grandes times da época."
+  },
+  {
+    "id": 5,
+    "nome": "Mingote",
+    "posicao": "Atacante",
+    "ano": 1923,
+    "imagem": "imagens/mingote.webp",
+    "nivel": "Titular",
+    "descricao": "Atacante veloz e driblador, decisivo nas partidas do título de 1923.",
+    "curiosidade": "Seu apelido virou sinônimo de velocidade na torcida vascaína."
+  },
+  {
+    "id": 6,
+    "nome": "Arlindo",
+    "posicao": "Atacante",
+    "ano": 1923,
+    "imagem": "imagens/arlindo.webp",
+    "nivel": "Titular",
+    "descricao": "Ponta habilidoso, com cruzamentos precisos e faro de gol.",
+    "curiosidade": "Marcou um dos gols mais lembrados da campanha de 1923."
+  },
+  {
+    "id": 7,
+    "nome": "Tortelinho",
+    "posicao": "Meio-campo",
+    "ano": 1923,
+    "imagem": "imagens/torterolli.webp",
+    "nivel": "Titular",
+    "descricao": "Meia criativo, responsável por organizar o jogo dos Camisas Negras.",
+    "curiosidade": "Era o cérebro do time, distribuía o jogo com muita inteligência."
+  },
+  {
+    "id": 8,
+    "nome": "Cecy",
+    "posicao": "Atacante",
+    "ano": 1923,
+    "imagem": "imagens/cecy.webp",
+    "nivel": "Titular",
+    "descricao": "Atacante oportunista, sempre bem posicionado dentro da área.",
+    "curiosidade": "Foi artilheiro do Vasco em várias partidas da temporada."
+  },
+  {
+    "id": 9,
+    "nome": "Paschoal",
+    "posicao": "Goleiro",
+    "ano": 1923,
+    "imagem": "imagens/paschoal.webp",
+    "nivel": "Reserva",
+    "descricao": "Goleiro reserva que sempre entrava com segurança quando era chamado.",
+    "curiosidade": "Era muito querido pelo elenco pela sua dedicação nos treinos."
+  },
+  {
+    "id": 10,
+    "nome": "Bolão",
+    "posicao": "Zagueiro",
+    "ano": 1923,
+    "imagem": "imagens/bolao.webp",
+    "nivel": "Reserva",
+    "descricao": "Zagueiro de força física impressionante, não deixava nenhum atacante passar.",
+    "curiosidade": "Ganhou o apelido por conta do seu chute forte."
+  },
+  {
+    "id": 11,
+    "nome": "Alfredo",
+    "posicao": "Meio-campo",
+    "ano": 1923,
+    "imagem": "imagens/alfredo.webp",
+    "nivel": "Reserva",
+    "descricao": "Volante incansável, marcava o dia todo e ainda saía para o jogo.",
+    "curiosidade": "Era o primeiro a chegar e o último a sair dos treinos."
+  },
+  {
+    "id": 12,
+    "nome": "Nicolino",
+    "posicao": "Atacante",
+    "ano": 1923,
+    "imagem": "imagens/nicolino.webp",
+    "nivel": "Reserva",
+    "descricao": "Ponta rápido e provocador, entrava no segundo tempo para mudar o jogo.",
+    "curiosidade": "Ficou famoso por dribles que levantavam a torcida."
+  },
+  {
+    "id": 13,
+    "nome": "Octacílio",
+    "posicao": "Zagueiro",
+    "ano": 1923,
+    "imagem": "imagens/octacilio.webp",
+    "nivel": "Titular",
+    "descricao": "Líder da defesa, organizava a linha e cobrava os companheiros.",
+    "curiosidade": "Usava a braçadeira de capitão em vários jogos."
+  },
+  {
+    "id": 14,
+    "nome": "Roberto",
+    "posicao": "Meio-campo",
+    "ano": 1923,
+    "imagem": "imagens/roberto.webp",
+    "nivel": "Titular",
+    "descricao": "Meia de muita classe, com passes que deixavam os atacantes na cara do gol.",
+    "curiosidade": "Era chamado de Maestro pelos companheiros."
+  },
+  {
+    "id": 15,
+    "nome": "Wilsinho",
+    "posicao": "Atacante",
+    "ano": 1923,
+    "imagem": "imagens/wilsinho.webp",
+    "nivel": "Reserva",
+    "descricao": "Jovem promessa do elenco, entrou para a história mesmo com poucos jogos.",
+    "curiosidade": "Era o mais novo do elenco campeão de 1923."
+  }
+]

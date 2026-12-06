@@ -1,0 +1,477 @@
+/* ===== VARIÁVEIS - TELAS PEQUENAS ===== */
+:root {
+    --cor-fundo: #f5f5f5;
+    --cor-card: #fff;
+    --cor-texto: #222;
+    --cor-header: #111;
+    --cor-header-2: #222;
+    --cor-destaque: #ffcc00;
+    --cor-vermelho: #b3121a;
+    --cor-vermelho-hover: #8f0e15;
+    --cor-hover: #000000;
+    --cor-borda: #ccc;
+    --cor-footer-texto: #fff;
+
+    --fonte-texto: 'Inter', sans-serif;
+    --fonte-titulo: 'Oswald', sans-serif;
+
+    --raio-card: 10px;
+    --raio-botao: 6px;
+    --raio-modal: 12px;
+    --sombra-card: 0 2px 8px rgba(0, 0, 0, .1);
+
+    --gap-grid: 0.6rem;
+    --max-grid: 500px;
+    --max-main: 1200px;
+
+    --fonte-card: 0.85rem;
+    --fonte-card-titulo: 0.9rem;
+    --fonte-card-texto: 0.8rem;
+}
+
+/* ===== GERAL - VALE PRA TODAS AS PÁGINAS ===== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--fonte-texto);
+    background: var(--cor-fundo);
+    color: var(--cor-texto);
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.img-origem, .img-camisas, .img-legado {
+  max-width: 400px;
+  width: 100%;
+  margin: 0 auto;
+  aspect-ratio: 4 / 3;
+}
+
+h1,
+h2,
+h3,
+.logo {
+    font-family: var(--fonte-titulo);
+}
+
+main {
+    padding: 1rem;
+    max-width: var(--max-main);
+    margin: 0 auto;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--cor-header);
+    color: var(--cor-footer-texto);
+    padding: .7rem 1.2rem;
+    text-decoration: none;
+    border: none;
+    border-radius: var(--raio-botao);
+    cursor: pointer;
+    margin: .4rem 0;
+    transition: .2s;
+}
+
+.btn:hover {
+    background: var(--cor-hover);
+    color: var(--cor-destaque);
+    transform: translateY(-2px);
+}
+
+.btn.ativo {
+    background: var(--cor-vermelho);
+    color: var(--cor-footer-texto);
+}
+
+.btn.ativo:hover {
+    background: var(--cor-vermelho-hover);
+    color: var(--cor-footer-texto);
+}
+
+a:focus-visible,
+button:focus-visible,
+.btn:focus-visible {
+    outline: 3px solid var(--cor-destaque);
+    outline-offset: 2px;
+}
+
+/* ===== HEADER + NAV - TODAS AS PÁGINAS ===== */
+header {
+    background: var(--cor-header);
+    color: var(--cor-footer-texto);
+    padding: 1rem;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+#menu-btn {
+    background: var(--cor-card);
+    color: var(--cor-header);
+    border: none;
+    padding: .5rem 1rem;
+    border-radius: var(--raio-botao);
+    cursor: pointer;
+}
+
+#nav-lista {
+    display: none;
+    list-style: none;
+    background: var(--cor-header-2);
+    padding: 1rem;
+}
+
+#nav-lista.aberto {
+    display: block;
+}
+
+#nav-lista a {
+    color: var(--cor-footer-texto);
+    text-decoration: none;
+    display: block;
+    padding: .8rem 1rem;
+    border-bottom: 3px solid transparent;
+    transition: .2s;
+}
+
+#nav-lista a:hover {
+    background: var(--cor-hover);
+    color: var(--cor-destaque);
+    border-bottom: 3px solid var(--cor-destaque);
+}
+
+#nav-lista a.ativo {
+    background: var(--cor-hover);
+    color: var(--cor-destaque);
+    font-weight: 700;
+    border-bottom: 3px solid var(--cor-destaque);
+}
+
+/* ====== FOOTER - TODAS AS PÁGINAS ====== */
+footer {
+    background: var(--cor-header);
+    color: var(--cor-footer-texto);
+    padding: 2.5rem 1rem 2rem;
+    margin-top: 3rem;
+    border-top: 3px solid #c0392b;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.footer-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+    text-align: left;
+}
+
+.footer-esquerda p {
+    margin: 0.3rem 0;
+}
+
+/* Nome em destaque */
+.footer-esquerda p:first-child {
+    font-weight: 700;
+    font-size: 1.05rem;
+    color: #fff;
+}
+
+/* Contador vira pílula */
+#contador {
+    display: inline-block;
+    margin-top: 0.4rem;
+    background: rgba(255, 255, 255, 0.10);
+    padding: 0.25rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    color: #ddd;
+}
+
+.footer-esquerda,
+.footer-centro,
+.footer-direita {
+    flex: 1;
+}
+
+.footer-centro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+    text-align: center;
+}
+
+/* Link do vídeo vira botão */
+.footer-centro a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: #7c1414;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    padding: 0.7rem 1.2rem;
+    border-radius: 50px;
+    transition: transform 0.2s, background 0.2s;
+    box-shadow: 0 4px 12px rgba(255, 0, 0, 0.3);
+    white-space: normal;
+    text-align: center;
+    line-height: 1.4;
+    max-width: 100%;
+}
+
+.footer-centro a:hover {
+    background: #cc0000;
+    transform: translateY(-2px);
+}
+
+.footer-direita {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.7rem;
+    text-align: right;
+}
+
+.footer-direita p {
+    margin: 0;
+    font-weight: 700;
+    color: #fff;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+}
+
+.redes-sociais {
+    display: flex;
+    gap: 1rem;
+    justify-content: flex-end;
+}
+
+.redes-sociais a {
+    display: block;
+    transition: transform 0.2s;
+}
+
+.redes-sociais a:hover {
+    transform: scale(1.2) translateY(-2px);
+}
+
+.redes-sociais img {
+    display: block;
+    width: 30px;
+    height: 30px;
+    filter: brightness(0) invert(1);
+}
+
+/* No celular volta a ficar empilhado e centralizado */
+@media (max-width: 600px) {
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 1.5rem;
+    }
+
+    .footer-direita {
+        align-items: center;
+        text-align: center;
+    }
+
+    .redes-sociais {
+        justify-content: center;
+    }
+}
+
+
+/* ===== CARDS / GRID - INDEX + ORIGEM + CAMISAS + LEGADO ===== */
+.grid {
+    display: grid;
+    gap: var(--gap-grid);
+    margin: 1.5rem auto;
+    grid-template-columns: 1fr;
+    max-width: var(--max-grid);
+}
+
+.card {
+    background: var(--cor-card);
+    border-radius: var(--raio-card);
+    overflow: hidden;
+    padding-bottom: 0.4rem;
+    box-shadow: var(--sombra-card);
+    font-size: var(--fonte-card);
+    display: flex;
+    flex-direction: column;
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 5 / 4;
+    object-fit: contain;
+    object-position: center;
+    background: #fff;
+    display: block;
+}
+
+.card h3,
+.card p,
+.card .btn {
+    margin: .3rem .6rem;
+}
+
+.card h3 {
+    font-size: var(--fonte-card-titulo);
+    line-height: 1.2;
+}
+
+.card p {
+    font-size: var(--fonte-card-texto);
+    line-height: 1.3;
+    line-clamp: 2;
+    overflow: hidden;
+}
+
+.card .btn {
+    margin-top: auto;
+    padding: .45rem .8rem;
+    font-size: .8rem;
+    text-align: center;
+}
+
+/* ===== PÁGINA ESPECÍFICA: INDEX ===== */
+.hero {
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 1.5rem;
+    padding: 0;
+    border-radius: 0;
+}
+
+.hero picture {
+    display: block;
+    width: 100%;
+}
+
+.hero img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 2 / 1;
+    display: block;
+}
+
+.hero-texto {
+    position: absolute;
+    left: 1rem;
+    bottom: 1.25rem;
+    right: 1rem;
+    padding: 1.25rem;
+    background: rgba(0, 0, 0, 0.65);
+    border-radius: var(--raio-card);
+    color: #fff;
+}
+
+.hero-texto h1 {
+    font-size: 2rem;
+    color: #fff;
+    margin-top: 0;
+}
+
+.hero-texto h1 span {
+    color: var(--cor-destaque);
+}
+
+.hero-texto p {
+    color: #eee;
+}
+
+/* ===== PÁGINA ESPECÍFICA: ORIGEM ===== */
+.linha-tempo {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+    margin: 1rem 0;
+}
+
+#texto-linha-tempo {
+    background: var(--cor-card);
+    padding: 1rem;
+    border-radius: 8px;
+    border-left: 5px solid var(--cor-vermelho);
+}
+
+/* ===== PÁGINA ESPECÍFICA: CAMISAS ===== */
+.filtros {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+    margin: 1rem 0;
+}
+
+#contador-jogadores {
+    font-weight: 700;
+    margin: 1rem 0;
+}
+
+/* Modal */
+dialog {
+    border: none;
+    border-radius: var(--raio-modal);
+    max-width: 500px;
+    width: 90%;
+    margin: auto;
+    padding: 1.5rem;
+}
+
+dialog::backdrop {
+    background: rgba(0, 0, 0, .7);
+}
+
+dialog img {
+    border-radius: 8px;
+    margin: 1rem 0;
+}
+
+/* ===== PÁGINA ESPECÍFICA: LEGADO ===== */
+form {
+    background: var(--cor-card);
+    padding: 1.5rem;
+    border-radius: var(--raio-card);
+    display: grid;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+form label {
+    font-weight: 600;
+    display: grid;
+    gap: .3rem;
+}
+
+form input,
+form select {
+    padding: .7rem;
+    border: 1px solid var(--cor-borda);
+    border-radius: var(--raio-botao);
+    width: 100%;
+}
