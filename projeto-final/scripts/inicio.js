@@ -1,4 +1,4 @@
-// scripts/inicio.js
+
 import { getJogadores } from "../data/curiosidades.mjs";
 
 // --- MENU / FOOTER ---

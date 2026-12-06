@@ -1,4 +1,3 @@
-// scripts/origem.js
 
 // --- MENU / FOOTER ---
 const menuBtn = document.querySelector("#menu-btn");

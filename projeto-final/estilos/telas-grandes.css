@@ -1,7 +1,6 @@
-/* ===== GERAL - DESKTOP ===== */
 @media (min-width: 1000px) {
 
-    /* GRID - 3 colunas no PC */
+
     .grid {
         grid-template-columns: repeat(3, 1fr);
         max-width: 1000px;
@@ -9,14 +8,13 @@
         gap: 1rem;
     }
 
-    /* HERO - ocupa a tela toda no PC, mas com altura travada */
+
     .hero {
         width: 100%;
         max-width: none;
         border-radius: 0;
         margin-bottom: 1.5rem;
         height: 70vh;
-        /* aqui que diminui a altura no PC */
         overflow: hidden;
     }
 
@@ -31,7 +29,7 @@
         height: 100%;
         object-fit: cover;
         object-position: center 25%;
-        
+
     }
 
     .hero-texto {
@@ -46,13 +44,12 @@
         font-size: 3rem;
     }
 
-    /* LEGADO - form mais estreito no centro */
+
     form {
         max-width: 600px;
         margin: 1.5rem auto;
     }
 
-    /* NAV - mostra barra, esconde hambúrguer no PC */
     #menu-btn {
         display: none;
     }

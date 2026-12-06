@@ -1,14 +1,12 @@
-/* ===== TABLET - 600px até 999px ===== */
 @media (min-width: 600px) and (max-width: 999px) {
 
-    /* GRID - 2 colunas no tablet */
+
     .grid {
         grid-template-columns: repeat(2, 1fr);
         max-width: 800px;
         margin: 0 auto;
     }
 
-    /* HERO - continua cheio no tablet */
     .hero {
         width: 100%;
         max-width: none;
@@ -25,7 +23,7 @@
         height: auto;
     }
 
-    /* NAV - aparece sem precisar clicar no menu */
+
     #menu-btn {
         display: none;
     }
@@ -38,10 +36,10 @@
 
 
     #nav-lista.aberto {
-    display: flex;
-}
+        display: flex;
+    }
 
-    /* FOOTER - tablet */
+
     .footer-container {
         flex-wrap: wrap;
         gap: 1.5rem;
@@ -58,7 +56,6 @@
         min-width: 180px;
     }
 
-    /* Botão vai pra baixo sozinho */
     .footer-centro {
         flex: 1 1 100%;
         order: 3;

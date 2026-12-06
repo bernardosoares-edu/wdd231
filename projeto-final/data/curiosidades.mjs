@@ -1,4 +1,4 @@
-// data/curiosidades.mjs
+
 // Módulo ES - busca os dados dos 15 jogadores no JSON local
 
 export async function getJogadores() {

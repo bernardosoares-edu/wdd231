@@ -1,4 +1,4 @@
-// scripts/resultado.js
+
 // Mostra os dados enviados pelo formulário de legado.html
 
 // --- MENU / FOOTER ---
@@ -29,7 +29,6 @@ const visitasEl = document.querySelector("#contador");
 if (visitasEl) visitasEl.textContent = `Você já visitou esta página ${visitas} vez(es).`;
 
 // --- PEGA OS DADOS DA URL ---
-// Ex: resultado.html?nome=Bernardo&resposta=1923&time=Vasco
 const params = new URLSearchParams(window.location.search);
 const nome = params.get("nome") || "Visitante";
 const resposta = params.get("resposta") || "-";

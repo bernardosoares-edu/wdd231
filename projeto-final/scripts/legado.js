@@ -1,4 +1,4 @@
-// scripts/legado.js
+
 const menuBtn = document.querySelector("#menu-btn");
 const navLista = document.querySelector("#nav-lista");
 
