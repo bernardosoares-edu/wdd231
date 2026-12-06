@@ -81,7 +81,7 @@
     }
 
     #nav-lista a.ativo {
-        background: #2a4a5a;
+        background: #000000;
         color: #ffcc00;
         font-weight: 700;
         border-bottom: 3px solid #ffcc00;
