@@ -49,11 +49,13 @@ img {
     display: block;
 }
 
-.img-origem, .img-camisas, .img-legado {
-  max-width: 400px;
-  width: 100%;
-  margin: 0 auto;
-  aspect-ratio: 4 / 3;
+.img-origem,
+.img-camisas,
+.img-legado {
+    max-width: 400px;
+    width: 100%;
+    margin: 0 auto;
+    aspect-ratio: 4 / 3;
 }
 
 h1,
@@ -348,7 +350,9 @@ footer {
 .card p {
     font-size: var(--fonte-card-texto);
     line-height: 1.3;
-    line-clamp: 2;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
     overflow: hidden;
 }
 
